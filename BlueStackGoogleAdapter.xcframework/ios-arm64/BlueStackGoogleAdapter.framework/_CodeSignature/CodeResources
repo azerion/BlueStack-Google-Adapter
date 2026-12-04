@@ -10,27 +10,27 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Q5pcVYqy9WIGqGYh08x5aAJ3FF8=
+		cT+xR8JMf37NzeVsCJvB0tfxW2Q=
 		</data>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		qnSOWfC/KAGguU4+DvoUSHWP+5A=
+		qz+/mospfrLtDDmYumlY7kS0oZA=
 		</data>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		JHfN6cYxyr7xag+dVp1Y2pf/++o=
+		Ee6FrwgyLnNVs/DjoYbTJSToBCg=
 		</data>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		2c8ta2mRkp2AV3G4lp4VSh7eNA8=
+		NzfLRHseMT3wSiVzICrtlkCleMI=
 		</data>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		JHfN6cYxyr7xag+dVp1Y2pf/++o=
+		Ee6FrwgyLnNVs/DjoYbTJSToBCg=
 		</data>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		IwiSJP6ebJrUw7C94YtlIhzKOTw=
+		Q3geuM+bTM6e4Yzx0deapVs57eQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -54,55 +54,55 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			qnSOWfC/KAGguU4+DvoUSHWP+5A=
+			qz+/mospfrLtDDmYumlY7kS0oZA=
 			</data>
 			<key>hash2</key>
 			<data>
-			XxOCYstQJHtpCMDGfroR04QaeKfyOhAmrS4Fn6YSsSg=
+			f2Xh8BGlgqHsm977Y8Nahc2LvFuo/opBiB0VvJ2iFp4=
 			</data>
 		</dict>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			JHfN6cYxyr7xag+dVp1Y2pf/++o=
+			Ee6FrwgyLnNVs/DjoYbTJSToBCg=
 			</data>
 			<key>hash2</key>
 			<data>
-			RwX4GNjcAbi23h8QAL2Wnv+DMlociilvbaIxZIDVwxA=
+			Z1hwHPH/ADOXwKqOhrT+ztCsAGm7qh0UtHxQ89d3/9o=
 			</data>
 		</dict>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			2c8ta2mRkp2AV3G4lp4VSh7eNA8=
+			NzfLRHseMT3wSiVzICrtlkCleMI=
 			</data>
 			<key>hash2</key>
 			<data>
-			6MvVi1IC0eSXLIEiflmvZTzedM9vzsJ1eVz4qUy2xc0=
+			M8kknGAnqQYP2Vih6g6Y970UdxR1AdqacyEntcakOOg=
 			</data>
 		</dict>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			JHfN6cYxyr7xag+dVp1Y2pf/++o=
+			Ee6FrwgyLnNVs/DjoYbTJSToBCg=
 			</data>
 			<key>hash2</key>
 			<data>
-			RwX4GNjcAbi23h8QAL2Wnv+DMlociilvbaIxZIDVwxA=
+			Z1hwHPH/ADOXwKqOhrT+ztCsAGm7qh0UtHxQ89d3/9o=
 			</data>
 		</dict>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			IwiSJP6ebJrUw7C94YtlIhzKOTw=
+			Q3geuM+bTM6e4Yzx0deapVs57eQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			kyaHR/9SWkKp7gfdc+WWOfijoLOV9Lr4dIdVX5aVopw=
+			kSDuehLNxOMbDe/jj/vqLWrgpc+rktYASm07L2eY6O4=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
