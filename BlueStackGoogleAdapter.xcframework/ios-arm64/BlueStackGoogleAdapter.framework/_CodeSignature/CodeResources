@@ -14,7 +14,7 @@
 		</data>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		qz+/mospfrLtDDmYumlY7kS0oZA=
+		ICegpE9nPauCwDLRbzxskqONGMg=
 		</data>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		Q3geuM+bTM6e4Yzx0deapVs57eQ=
+		fgWIMgl9mAig4yZcHwPLaMeAttU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -54,11 +54,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			qz+/mospfrLtDDmYumlY7kS0oZA=
+			ICegpE9nPauCwDLRbzxskqONGMg=
 			</data>
 			<key>hash2</key>
 			<data>
-			f2Xh8BGlgqHsm977Y8Nahc2LvFuo/opBiB0VvJ2iFp4=
+			uXm2axYSdRzjPEcbmfjye5EqNfkTmuld4McECT2oaHs=
 			</data>
 		</dict>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -98,11 +98,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Q3geuM+bTM6e4Yzx0deapVs57eQ=
+			fgWIMgl9mAig4yZcHwPLaMeAttU=
 			</data>
 			<key>hash2</key>
 			<data>
-			kSDuehLNxOMbDe/jj/vqLWrgpc+rktYASm07L2eY6O4=
+			UQ5BI5iZ/OkL1Zp+RSzWNuXm1IrszaqFGLjwDOR/waA=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

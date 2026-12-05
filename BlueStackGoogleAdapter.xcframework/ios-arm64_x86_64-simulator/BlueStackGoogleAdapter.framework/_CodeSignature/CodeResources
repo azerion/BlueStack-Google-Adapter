@@ -14,7 +14,7 @@
 		</data>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		qz+/mospfrLtDDmYumlY7kS0oZA=
+		ICegpE9nPauCwDLRbzxskqONGMg=
 		</data>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		J3Eq3eD124E/BidoGTbfUlTuJv0=
+		D/k2JZUcaDP88tCehI6WKCPnYa8=
 		</data>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		qz+/mospfrLtDDmYumlY7kS0oZA=
+		ICegpE9nPauCwDLRbzxskqONGMg=
 		</data>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		AnqqaJT2jBOLKwMv7I7eCWXVET8=
+		9LsILcmlpwLCXqXEDphCN/V8xtk=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -74,11 +74,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			qz+/mospfrLtDDmYumlY7kS0oZA=
+			ICegpE9nPauCwDLRbzxskqONGMg=
 			</data>
 			<key>hash2</key>
 			<data>
-			f2Xh8BGlgqHsm977Y8Nahc2LvFuo/opBiB0VvJ2iFp4=
+			uXm2axYSdRzjPEcbmfjye5EqNfkTmuld4McECT2oaHs=
 			</data>
 		</dict>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -118,22 +118,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			J3Eq3eD124E/BidoGTbfUlTuJv0=
+			D/k2JZUcaDP88tCehI6WKCPnYa8=
 			</data>
 			<key>hash2</key>
 			<data>
-			U1ZB3MX12WMcbPaUINr+2TRTC44o2j4DWNN4YA2tyEY=
+			cGFhQzsQIWwyAULnfsa6BDtXuqn7SqQNm/s4MUuRq3k=
 			</data>
 		</dict>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			qz+/mospfrLtDDmYumlY7kS0oZA=
+			ICegpE9nPauCwDLRbzxskqONGMg=
 			</data>
 			<key>hash2</key>
 			<data>
-			f2Xh8BGlgqHsm977Y8Nahc2LvFuo/opBiB0VvJ2iFp4=
+			uXm2axYSdRzjPEcbmfjye5EqNfkTmuld4McECT2oaHs=
 			</data>
 		</dict>
 		<key>Modules/BlueStackGoogleAdapter.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -173,11 +173,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			AnqqaJT2jBOLKwMv7I7eCWXVET8=
+			9LsILcmlpwLCXqXEDphCN/V8xtk=
 			</data>
 			<key>hash2</key>
 			<data>
-			P26Kqi6ev31zseZd/BzWLIW6jM5Rmd0S0JHbhcGkorM=
+			5o7qxYSKpwBfP9rUTb0ognU9qFiGcoscNFu0H+IPXJ0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
